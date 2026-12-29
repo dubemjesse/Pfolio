@@ -40,6 +40,25 @@ const toggleNavbar = function () {
 
 addEventOnElements(navTogglers, "click", toggleNavbar);
 
+/**
+ * close the menu after choosing a section
+ */
+
+const navLinks = document.querySelectorAll("[data-nav-link]");
+
+addEventOnElements(navLinks, "click", function () {
+  if (navbar.classList.contains("active")) toggleNavbar();
+});
+
+
+
+/**
+ * FOOTER YEAR
+ */
+
+const yearEl = document.querySelector("[data-year]");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
+
 
 
 /**

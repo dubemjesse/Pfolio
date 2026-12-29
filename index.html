@@ -4,12 +4,24 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Jesse Odoh - Web & App Developer</title>
-    <meta name="title" content="Jesse Odoh - Web & App Developer" />
+    <title>Jesse Odoh — Senior Applications & Software Developer</title>
+    <meta
+      name="title"
+      content="Jesse Odoh — Senior Applications & Software Developer"
+    />
     <meta
       name="description"
-      content="This is a personal portfolio html template made by Jesse Odoh"
+      content="Jesse Odoh is a senior applications and software developer with 7+ years building secure, high-performance web, cloud and fintech applications with React, Node.js, TypeScript and SQL."
     />
+    <meta name="author" content="Jesse Odoh" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jesse Odoh — Senior Software Developer" />
+    <meta
+      property="og:description"
+      content="7+ years building secure, scalable web, cloud and fintech applications."
+    />
+    <meta property="og:image" content="./assets/images/Ai2.jpg" />
 
     <link rel="shortcut icon" href="./J.png" type="image/png" />
 
@@ -23,8 +35,8 @@
     <link rel="stylesheet" href="./assets/css/style.css" />
     <link rel="preload" as="image" href="./assets/images/Ai2.jpg" />
   </head>
-  <body>
-    <!-- 
+  <body id="top">
+    <!--
     - #PRELOADER
   -->
 
@@ -32,18 +44,18 @@
       <div class="circle"></div>
     </div>
 
-    <!-- 
+    <!--
     - #HEADER
   -->
 
     <header class="header" data-header>
       <div class="container">
-        <a href="#" class="logo">
+        <a href="#top" class="logo">
           <img
             src="./assets/images/images3.png"
             width="170"
             height="40"
-            alt="Pfolio home"
+            alt="Jesse Odoh — home"
           />
         </a>
 
@@ -60,23 +72,39 @@
         <nav class="navbar" data-navbar>
           <ul class="navbar-list">
             <li>
-              <a href="#" class="navbar-link">Home</a>
+              <a href="#top" class="navbar-link" data-nav-link>Home</a>
             </li>
 
             <li>
-              <a href="./Resume.pdf" class="navbar-link">Resume</a>
+              <a href="#services" class="navbar-link" data-nav-link>What I Do</a>
             </li>
 
             <li>
-              <a href="#" class="navbar-link">Services</a>
+              <a href="#about" class="navbar-link" data-nav-link>About</a>
             </li>
 
             <li>
-              <a href="#" class="navbar-link">Portfolio</a>
+              <a href="#experience" class="navbar-link" data-nav-link
+                >Experience</a
+              >
             </li>
 
             <li>
-              <a href="#" class="navbar-link">Contact</a>
+              <a href="#work" class="navbar-link" data-nav-link>Selected Work</a>
+            </li>
+
+            <li>
+              <a href="#contact" class="navbar-link" data-nav-link>Contact</a>
+            </li>
+
+            <li>
+              <a
+                href="./Resume.pdf"
+                class="navbar-link"
+                target="_blank"
+                rel="noopener"
+                >Resume</a
+              >
             </li>
           </ul>
         </nav>
@@ -87,7 +115,7 @@
 
     <main>
       <article>
-        <!-- 
+        <!--
         - #HERO
       -->
 
@@ -96,51 +124,70 @@
             <div class="hero-content">
               <h1 class="h1 hero-title">Jesse Odoh</h1>
 
-              <p class="hero-subtitle">Creative Web & App Developer</p>
+              <p class="hero-subtitle">
+                Senior Applications &amp; Software Developer
+              </p>
 
               <div class="hero-banner">
                 <img
                   src="./assets/images/Ai2.jpg"
-                  width="800"
-                  height="800"
-                  alt="Jesse Odoh"
+                  width="598"
+                  height="762"
+                  alt="Portrait of Jesse Odoh"
                   class="w-100"
                 />
               </div>
 
               <p class="section-text">
-                Hi, I’m Jesse Odoh and I am creative web & app developer who
-                dream making the world better place by creating captivating
-                products.
+                I build secure, fast applications for the web and the cloud —
+                most recently core financial systems serving 100,000+ active
+                users. Seven years across React, Node.js, TypeScript and SQL,
+                from the first Figma frame to the production pipeline.
               </p>
 
-              <a href="./Resume.pdf" class="btn has-before">
-                <span class="span">Download CV</span>
+              <div class="hero-actions">
+                <a
+                  href="./Resume.pdf"
+                  class="btn has-before"
+                  download="Jesse-Odoh-Resume.pdf"
+                >
+                  <span class="span">Download CV</span>
 
-                <ion-icon name="download-outline" aria-hidden="true"></ion-icon>
-              </a>
+                  <ion-icon name="download-outline" aria-hidden="true"></ion-icon>
+                </a>
+
+                <a href="#work" class="btn has-before">
+                  <span class="span">See my work</span>
+
+                  <ion-icon name="arrow-down-outline" aria-hidden="true"></ion-icon>
+                </a>
+              </div>
             </div>
           </div>
         </section>
 
-        <!-- 
+        <!--
         - #SERVICE
       -->
 
-        <section class="service" aria-labelledby="service-label">
+        <section
+          class="service"
+          id="services"
+          aria-labelledby="service-label"
+        >
           <div class="container">
             <div class="title-wrapper">
               <div>
-                <p class="section-subtitle">Services That I Provide</p>
+                <p class="section-subtitle">How I can help</p>
 
-                <h2 class="h2 section-title" id="service-label">Services</h2>
+                <h2 class="h2 section-title" id="service-label">What I Do</h2>
               </div>
 
               <p class="section-text">
-                Phasellus et lacus suscipit congue nisl the volutpat magna.
-                donec miss the drana risus tincidunt convallis velit orci congue
-                tortor eu dignissim ipsum suam non odio. Pellenta esuntion miss
-                the imperdiet metus ornare.
+                My background runs from data analysis to UI design to backend
+                engineering, so I tend to own features end to end: understand
+                the business problem, design the interface, build the API, and
+                ship it through an automated pipeline.
               </p>
             </div>
 
@@ -152,135 +199,102 @@
                       <ion-icon name="desktop-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">Website Design</h3>
+                    <h3 class="h3 card-title">Web Applications</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      Responsive, accessible React and Vue apps in TypeScript
+                      and Tailwind, built on reusable component libraries.
                     </p>
 
                     <span class="text-lg card-number">01</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my website design service"
-                    ></a>
                   </div>
                 </li>
 
                 <li class="slider-item" data-slider-item>
                   <div class="service-card">
                     <div class="card-icon">
-                      <ion-icon name="podium-outline"></ion-icon>
+                      <ion-icon name="git-network-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">SEO Marketing</h3>
+                    <h3 class="h3 card-title">APIs &amp; Backend</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      REST and GraphQL services in Node.js and Java, with
+                      query optimisation and caching that keep response times
+                      low under load.
                     </p>
 
                     <span class="text-lg card-number">02</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my SEO Marketing service"
-                    ></a>
                   </div>
                 </li>
 
                 <li class="slider-item" data-slider-item>
                   <div class="service-card">
                     <div class="card-icon">
-                      <ion-icon name="basket-outline"></ion-icon>
+                      <ion-icon name="cloud-upload-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">eCommerce</h3>
+                    <h3 class="h3 card-title">Cloud &amp; DevOps</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      Containerised microservices on Docker, Kubernetes and AWS
+                      Lambda, shipped through Jenkins and GitHub Actions
+                      pipelines.
                     </p>
 
                     <span class="text-lg card-number">03</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my eCommerce service"
-                    ></a>
                   </div>
                 </li>
 
                 <li class="slider-item" data-slider-item>
                   <div class="service-card">
                     <div class="card-icon">
-                      <ion-icon name="color-filter-outline"></ion-icon>
+                      <ion-icon name="shield-checkmark-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">Graphic Design</h3>
+                    <h3 class="h3 card-title">Financial Systems</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      Secure banking applications where reliability matters,
+                      designed to hold up through transaction peaks.
                     </p>
 
                     <span class="text-lg card-number">04</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my Graphic Design service"
-                    ></a>
                   </div>
                 </li>
 
                 <li class="slider-item" data-slider-item>
                   <div class="service-card">
                     <div class="card-icon">
-                      <ion-icon name="megaphone-outline"></ion-icon>
+                      <ion-icon name="analytics-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">Digital Marketing</h3>
+                    <h3 class="h3 card-title">Data &amp; Dashboards</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      SQL, Python and R analysis, presented as Power BI,
+                      Tableau and Looker dashboards that people actually use
+                      day to day.
                     </p>
 
                     <span class="text-lg card-number">05</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my Digital Marketing service"
-                    ></a>
                   </div>
                 </li>
 
                 <li class="slider-item" data-slider-item>
                   <div class="service-card">
                     <div class="card-icon">
-                      <ion-icon name="chatbubbles-outline"></ion-icon>
+                      <ion-icon name="color-palette-outline"></ion-icon>
                     </div>
 
-                    <h3 class="h3 card-title">Social Media</h3>
+                    <h3 class="h3 card-title">UI/UX Design</h3>
 
                     <p class="card-text">
-                      Website ravida surna eveti semen the conse tusio anivite
-                      dianne one nivam acestion vue artin dictum.
+                      Interface design in Figma and Adobe XD, worked out with
+                      the engineering in mind so the design survives the build.
                     </p>
 
                     <span class="text-lg card-number">06</span>
-
-                    <a
-                      href="#"
-                      class="layer-link"
-                      aria-label="More about my Social Media service"
-                    ></a>
                   </div>
                 </li>
               </ul>
@@ -308,80 +322,121 @@
           </div>
         </section>
 
-        <!-- 
-        - #SKILLS
+        <!--
+        - #ABOUT / SKILLS
       -->
 
-        <section class="section skills" aria-label="our skills">
+        <section
+          class="section skills"
+          id="about"
+          aria-labelledby="about-label"
+        >
           <div class="container">
-            <p class="section-subtitle">I Make The Future</p>
+            <p class="section-subtitle">About me</p>
 
-            <h2 class="h2 section-title">I Develop & Create Digital Future.</h2>
+            <h2 class="h2 section-title" id="about-label">
+              From spreadsheets to production systems.
+            </h2>
 
             <div class="skills-wrapper">
               <div>
                 <p class="section-text">
-                  Pellentesque magna magna semper dapibus felis necatin aliuen
-                  risus. Pellentesque habitant morbi senectus dictum.
+                  I studied accounting at Babcock University, and my first job
+                  was as a data analyst at Datalinks in Lagos, pulling insight
+                  out of 100k+ records with SQL, Python and R. Building
+                  dashboards for people led me to design interfaces for them,
+                  and designing interfaces led me to build the software
+                  behind them.
                 </p>
 
                 <p class="section-text">
-                  Web design magna magna semper dapibus felis necatin aliuen
-                  risus. Pellentesque habitant morbi tristique senectus the
-                  neuse malesuada nullam ac lorem miss the duru.
+                  For the last few years I've been at Kenechukwu Microfinance
+                  Bank, first as a web developer and then as an applications
+                  developer, working on financial systems where downtime and
+                  slow queries cost real money. I care about measurable
+                  results: faster load times, fewer failed releases, and
+                  uptime that holds when traffic spikes.
                 </p>
 
-                <a href="#" class="btn has-before">jesseodoh96@gmail.com</a>
+                <a href="mailto:jesseodoh96@gmail.com" class="btn has-before"
+                  >jesseodoh96@gmail.com</a
+                >
               </div>
 
               <div>
-                <ul class="skills-list">
-                  <li>
-                    <div class="progress-wrapper">
-                      <p class="progress-label">Design</p>
-
-                      <data class="progress-value" value="90">90%</data>
-                    </div>
-
-                    <div class="progress-bg">
-                      <div class="progress" style="width: 90%"></div>
-                    </div>
+                <ul class="stats-list">
+                  <li class="stat">
+                    <data class="stat-value" value="7">7+</data>
+                    <p class="stat-label">Years building software</p>
                   </li>
 
-                  <li>
-                    <div class="progress-wrapper">
-                      <p class="progress-label">Branding</p>
-
-                      <data class="progress-value" value="80">80%</data>
-                    </div>
-
-                    <div class="progress-bg">
-                      <div class="progress" style="width: 80%"></div>
-                    </div>
+                  <li class="stat">
+                    <data class="stat-value" value="99.8">99.8%</data>
+                    <p class="stat-label">Uptime on banking microservices</p>
                   </li>
 
-                  <li>
-                    <div class="progress-wrapper">
-                      <p class="progress-label">Web Design</p>
-
-                      <data class="progress-value" value="95">95%</data>
-                    </div>
-
-                    <div class="progress-bg">
-                      <div class="progress" style="width: 95%"></div>
-                    </div>
+                  <li class="stat">
+                    <data class="stat-value" value="100000">100k+</data>
+                    <p class="stat-label">Active users supported</p>
                   </li>
 
-                  <li>
-                    <div class="progress-wrapper">
-                      <p class="progress-label">Social Media</p>
+                  <li class="stat">
+                    <data class="stat-value" value="95">58 → 95</data>
+                    <p class="stat-label">Lighthouse score improvement</p>
+                  </li>
+                </ul>
 
-                      <data class="progress-value" value="85">85%</data>
-                    </div>
+                <ul class="skill-groups">
+                  <li class="skill-group">
+                    <p class="skill-group-title">Languages</p>
+                    <ul class="tag-list">
+                      <li class="tag">JavaScript</li>
+                      <li class="tag">TypeScript</li>
+                      <li class="tag">Java</li>
+                      <li class="tag">Python</li>
+                      <li class="tag">SQL</li>
+                    </ul>
+                  </li>
 
-                    <div class="progress-bg">
-                      <div class="progress" style="width: 85%"></div>
-                    </div>
+                  <li class="skill-group">
+                    <p class="skill-group-title">Frontend</p>
+                    <ul class="tag-list">
+                      <li class="tag">React</li>
+                      <li class="tag">Vue.js</li>
+                      <li class="tag">Tailwind CSS</li>
+                    </ul>
+                  </li>
+
+                  <li class="skill-group">
+                    <p class="skill-group-title">Backend &amp; Cloud</p>
+                    <ul class="tag-list">
+                      <li class="tag">Node.js</li>
+                      <li class="tag">REST</li>
+                      <li class="tag">GraphQL</li>
+                      <li class="tag">Docker</li>
+                      <li class="tag">Kubernetes</li>
+                      <li class="tag">AWS Lambda</li>
+                      <li class="tag">Jenkins</li>
+                      <li class="tag">GitHub Actions</li>
+                    </ul>
+                  </li>
+
+                  <li class="skill-group">
+                    <p class="skill-group-title">Testing</p>
+                    <ul class="tag-list">
+                      <li class="tag">Jest</li>
+                      <li class="tag">Cypress</li>
+                    </ul>
+                  </li>
+
+                  <li class="skill-group">
+                    <p class="skill-group-title">Data &amp; Design</p>
+                    <ul class="tag-list">
+                      <li class="tag">Power BI</li>
+                      <li class="tag">Excel</li>
+                      <li class="tag">Figma</li>
+                      <li class="tag">Adobe XD</li>
+                    </ul>
                   </li>
                 </ul>
               </div>
@@ -389,203 +444,321 @@
           </div>
         </section>
 
-        <!-- 
-        - #PORTFOLIO
+        <!--
+        - #EXPERIENCE
       -->
 
-        <section class="portfolio" aria-labelledby="portfolio-label">
-          <div class="title-wrapper container">
-            <div>
-              <p class="section-subtitle" id="portfolio-label">Our Works</p>
+        <section
+          class="section experience"
+          id="experience"
+          aria-labelledby="experience-label"
+        >
+          <div class="container">
+            <p class="section-subtitle">Where I've worked</p>
 
-              <h2 class="h2 section-title">Portfolio</h2>
+            <h2 class="h2 section-title" id="experience-label">Experience</h2>
+
+            <ol class="timeline">
+              <li class="timeline-item">
+                <div class="timeline-meta">
+                  <p class="timeline-date">Feb 2023 — Sep 2025</p>
+                  <p class="timeline-place">Nsukka, Enugu State</p>
+                </div>
+
+                <div class="timeline-body">
+                  <h3 class="h3 timeline-role">
+                    Applications / Software Developer
+                  </h3>
+                  <p class="timeline-company">Kenechukwu Microfinance Bank</p>
+
+                  <ul class="timeline-points">
+                    <li>
+                      Designed and deployed secure financial applications in
+                      Java, Node.js and SQL, cutting downtime by 30%.
+                    </li>
+                    <li>
+                      Built REST and GraphQL APIs between internal systems,
+                      reducing data retrieval time by 40%.
+                    </li>
+                    <li>
+                      Automated build, test and deploy with Jenkins and GitHub
+                      Actions — 35% fewer release errors and releases three
+                      times a week.
+                    </li>
+                    <li>
+                      Ran microservices on Docker, Kubernetes and AWS Lambda at
+                      99.8% uptime through transaction peaks.
+                    </li>
+                    <li>
+                      Improved backend response times by 45% through query
+                      optimisation and caching, supporting 100,000+ active
+                      users.
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">
+                  <p class="timeline-date">Apr 2021 — Feb 2023</p>
+                  <p class="timeline-place">Nsukka, Enugu State</p>
+                </div>
+
+                <div class="timeline-body">
+                  <h3 class="h3 timeline-role">Web Developer</h3>
+                  <p class="timeline-company">Kenechukwu Microfinance Bank</p>
+
+                  <ul class="timeline-points">
+                    <li>
+                      Built 120+ reusable UI components in React, Vue,
+                      TypeScript, Tailwind and Storybook, and raised
+                      Lighthouse scores from 58 to 95.
+                    </li>
+                    <li>
+                      Cut load times by 1.6s with server-side rendering, code
+                      splitting and CDN caching; session duration rose 22%.
+                    </li>
+                    <li>
+                      Introduced Jest and Cypress test suites, reducing
+                      post-release bugs by 40%.
+                    </li>
+                    <li>
+                      Shipped PWA offline support, lifting mobile retention by
+                      12%.
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">
+                  <p class="timeline-date">Feb 2017 — Apr 2021</p>
+                  <p class="timeline-place">Florida, United States</p>
+                </div>
+
+                <div class="timeline-body">
+                  <h3 class="h3 timeline-role">UI/UX Designer</h3>
+                  <p class="timeline-company">Avatrade Market Place</p>
+
+                  <ul class="timeline-points">
+                    <li>
+                      Built and maintained Power BI and Excel dashboards that
+                      sped up decision-making by 35%.
+                    </li>
+                    <li>
+                      Analysed large datasets with SQL to inform business and
+                      financial decisions.
+                    </li>
+                    <li>
+                      Prepared financial and audit reports in line with tax
+                      regulations and reporting standards.
+                    </li>
+                  </ul>
+                </div>
+              </li>
+
+              <li class="timeline-item">
+                <div class="timeline-meta">
+                  <p class="timeline-date">Jan 2015 — Jan 2017</p>
+                  <p class="timeline-place">Lagos, Nigeria</p>
+                </div>
+
+                <div class="timeline-body">
+                  <h3 class="h3 timeline-role">Data Analyst</h3>
+                  <p class="timeline-company">Datalinks</p>
+
+                  <ul class="timeline-points">
+                    <li>
+                      Analysed 100k+ records with SQL, Python and R and
+                      automated 50+ recurring reports.
+                    </li>
+                    <li>
+                      Built 15+ Tableau, Power BI and Looker dashboards tracking
+                      100+ KPIs for 500+ daily users.
+                    </li>
+                    <li>
+                      Ran A/B tests and statistical analysis across 30+
+                      campaigns to guide marketing and product decisions.
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+
+            <div class="credentials">
+              <div>
+                <p class="h4 credentials-title">Education</p>
+
+                <ul class="credentials-list">
+                  <li>
+                    <p class="credentials-name">ACCP Certificate, Data Science</p>
+                    <p>Aptech Computer Education · 2022 — 2023</p>
+                  </li>
+
+                  <li>
+                    <p class="credentials-name">BSc Accounting</p>
+                    <p>Babcock University · 2017</p>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <p class="h4 credentials-title">Certifications</p>
+
+                <ul class="credentials-list">
+                  <li>
+                    <p class="credentials-name">Google Analytics Certification</p>
+                    <p>Google</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!--
+        - #WORK
+      -->
+
+        <section class="section work" id="work" aria-labelledby="work-label">
+          <div class="container">
+            <div class="title-wrapper">
+              <div>
+                <p class="section-subtitle">Selected work</p>
+
+                <h2 class="h2 section-title" id="work-label">Projects</h2>
+              </div>
+
+              <p class="section-text">
+                Most of my recent work is internal banking software, so I
+                can't link to it publicly. Here's what I built and what changed
+                because of it.
+              </p>
             </div>
 
-            <p class="section-text">
-              Phasellus et lacus suscipit congue nisl the volutpat magna. donec
-              miss the drana risus tincidunt convallis velit orci congue tortor
-              eu dignissim ipsum suam non odio. Pellenta esuntion miss the
-              imperdiet metus ornare.
-            </p>
-          </div>
+            <ul class="work-list">
+              <li>
+                <div class="work-card">
+                  <p class="work-tag">Fintech · Backend</p>
 
-          <div class="slider" data-slider>
-            <ul class="slider-container" data-slider-container>
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-1.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
+                  <h3 class="h3 work-title">Core Banking Services</h3>
 
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Lab. 001</h3>
+                  <p class="work-text">
+                    Moved a microfinance bank's transaction-facing services to
+                    containerised microservices with automated deployments, so
+                    they stay up at peak volume and ship several times a week.
+                  </p>
 
-                    <p class="card-text">Website Design</p>
-                  </div>
+                  <ul class="work-results">
+                    <li><strong>99.8%</strong> uptime</li>
+                    <li><strong>−45%</strong> response time</li>
+                    <li><strong>3×</strong> weekly releases</li>
+                  </ul>
 
-                  <a href="#" class="layer-link"></a>
+                  <ul class="tag-list">
+                    <li class="tag">Java</li>
+                    <li class="tag">Node.js</li>
+                    <li class="tag">Kubernetes</li>
+                    <li class="tag">AWS Lambda</li>
+                  </ul>
                 </div>
               </li>
 
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-2.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
+              <li>
+                <div class="work-card">
+                  <p class="work-tag">Frontend · Design System</p>
 
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Aer Agency</h3>
+                  <h3 class="h3 work-title">Component Library</h3>
 
-                    <p class="card-text">Website / Development</p>
-                  </div>
+                  <p class="work-text">
+                    120+ reusable, documented UI components shared across the
+                    bank's React and Vue apps, built with the design team to
+                    keep the product consistent and fast.
+                  </p>
 
-                  <a href="#" class="layer-link"></a>
+                  <ul class="work-results">
+                    <li><strong>120+</strong> components</li>
+                    <li><strong>58 → 95</strong> Lighthouse</li>
+                    <li><strong>+18%</strong> engagement</li>
+                  </ul>
+
+                  <ul class="tag-list">
+                    <li class="tag">React</li>
+                    <li class="tag">Vue</li>
+                    <li class="tag">TypeScript</li>
+                    <li class="tag">Storybook</li>
+                  </ul>
                 </div>
               </li>
 
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-3.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
+              <li>
+                <div class="work-card">
+                  <p class="work-tag">Data · Analytics</p>
 
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Joker Card</h3>
+                  <h3 class="h3 work-title">KPI Dashboards</h3>
 
-                    <p class="card-text">UX Design / Web App</p>
-                  </div>
+                  <p class="work-text">
+                    A suite of interactive dashboards and automated reports
+                    that replaced manual spreadsheet work for several
+                    departments at Datalinks.
+                  </p>
 
-                  <a href="#" class="layer-link"></a>
+                  <ul class="work-results">
+                    <li><strong>15+</strong> dashboards</li>
+                    <li><strong>100+</strong> KPIs</li>
+                    <li><strong>500+</strong> daily users</li>
+                  </ul>
+
+                  <ul class="tag-list">
+                    <li class="tag">SQL</li>
+                    <li class="tag">Python</li>
+                    <li class="tag">Tableau</li>
+                    <li class="tag">Power BI</li>
+                  </ul>
                 </div>
               </li>
 
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-4.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
+              <li>
+                <div class="work-card">
+                  <p class="work-tag">Personal Project · 2022</p>
 
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Peaky Blinders</h3>
+                  <h3 class="h3 work-title">Expense Tracker</h3>
 
-                    <p class="card-text">Website / UX Design</p>
-                  </div>
+                  <p class="work-text">
+                    A personal finance app for logging and categorising
+                    everyday spending, built to put my accounting background
+                    and front-end skills into one product.
+                  </p>
 
-                  <a href="#" class="layer-link"></a>
-                </div>
-              </li>
-
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-5.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
-
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Design Zoom</h3>
-
-                    <p class="card-text">Branding / Design</p>
-                  </div>
-
-                  <a href="#" class="layer-link"></a>
-                </div>
-              </li>
-
-              <li class="slider-item">
-                <div
-                  class="portfolio-card img-holder"
-                  style="--width: 600; --height: 600"
-                >
-                  <img
-                    src="./assets/images/portfolio-6.jpg"
-                    width="600"
-                    height="600"
-                    loading="lazy"
-                    alt="portfolio"
-                    class="img-cover"
-                  />
-
-                  <div class="card-content">
-                    <h3 class="h3 card-title">Out Zone</h3>
-
-                    <p class="card-text">UX Design / Web App</p>
-                  </div>
-
-                  <a href="#" class="layer-link"></a>
+                  <ul class="tag-list">
+                    <li class="tag">JavaScript</li>
+                    <li class="tag">React</li>
+                  </ul>
                 </div>
               </li>
             </ul>
-
-            <div class="slider-controls">
-              <button
-                class="slider-control prev"
-                data-slider-prev
-                aria-label="Slide to previous item"
-              >
-                <div class="line"></div>
-                <div class="arrow"></div>
-              </button>
-
-              <button
-                class="slider-control next"
-                data-slider-next
-                aria-label="Slide to next item"
-              >
-                <div class="line"></div>
-                <div class="arrow"></div>
-              </button>
-            </div>
           </div>
         </section>
       </article>
     </main>
 
-    <!-- 
+    <!--
     - #FOOTER
   -->
 
-    <footer class="footer">
+    <footer class="footer" id="contact">
       <div class="container">
+        <div class="footer-cta">
+          <p class="section-subtitle">Contact</p>
+
+          <h2 class="h2 footer-title">Have a project or a role in mind?</h2>
+
+          <p class="section-text">
+            I'm open to senior engineering roles and select freelance work.
+            Email is the quickest way to reach me.
+          </p>
+        </div>
+
         <ul class="footer-list">
           <li>
             <p class="h4 footer-list-title">Get in touch</p>
@@ -600,42 +773,62 @@
 
         <ul class="footer-list">
           <li>
-            <p class="h4 footer-list-title">Locations</p>
+            <p class="h4 footer-list-title">Location</p>
           </li>
 
           <li>
-            <a href="#" class="footer-link">Lagos — Nigeria</a>
+            <p class="footer-link">Maryland, United States</p>
           </li>
         </ul>
 
         <ul class="social-list">
           <li>
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
-            </a>
-          </li>
-
-          <li>
-            <a href="#" class="social-link">
+            <a
+              href="https://www.linkedin.com/in/jesse-odoh"
+              class="social-link"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+            >
               <ion-icon name="logo-linkedin"></ion-icon>
             </a>
           </li>
+
+          <li>
+            <a
+              href="mailto:jesseodoh96@gmail.com"
+              class="social-link"
+              aria-label="Email"
+            >
+              <ion-icon name="mail-outline"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="./Resume.pdf"
+              class="social-link"
+              target="_blank"
+              rel="noopener"
+              aria-label="Resume (PDF)"
+            >
+              <ion-icon name="document-text-outline"></ion-icon>
+            </a>
+          </li>
         </ul>
+
+        <p class="copyright">
+          &copy; <span data-year>2026</span> Jesse Odoh
+        </p>
       </div>
     </footer>
 
-    <!-- 
+    <!--
     - custom js link
   -->
     <script src="./assets/js/script.js"></script>
 
-    <!-- 
+    <!--
     - ionicon link
   -->
     <script
